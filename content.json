@@ -352,8 +352,10 @@
               "by": "Favorite place in the world"
             },
             {
-              "name": "Momo, a Nepalese and Tibetan dumpling",
-              "by": "Favorite food"
+              "name": "Momo",
+              "by": "Favorite food",
+              "photo": "img/momo.webp",
+              "nudge": "Click me"
             },
             {
               "name": "Run a full marathon",

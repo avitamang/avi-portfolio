@@ -246,6 +246,12 @@ content:
                       - name: by
                         label: By
                         type: string
+                      - name: photo
+                        label: Photo
+                        type: image
+                      - name: nudge
+                        label: Nudge
+                        type: string
       - name: skills
         label: Skills
         type: object
