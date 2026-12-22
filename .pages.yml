@@ -109,6 +109,12 @@ content:
               - name: image_wide
                 label: Image wide
                 type: image
+              - name: link_2
+                label: Link 2
+                type: string
+              - name: link_2_text
+                label: Link 2 text
+                type: string
       - name: social
         label: Social
         type: object
