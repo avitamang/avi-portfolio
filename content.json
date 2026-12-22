@@ -63,13 +63,13 @@
   },
   "campaigns": {
     "title": "Campaigns for the Financial Markets Authority",
-    "intro": "Public campaigns that helped New Zealanders invest carefully, spot bad ads and question advice they see online.",
+    "intro": "Public campaigns that helped New Zealanders invest carefully, spot bad ads and question advice they see online. I was part of every communications campaign during my time on the team, and each card shows what I did.",
     "cards": [
       {
         "title": "The Great FMA Debate 2021",
         "role": "Marketing, social and event logistics",
         "image": "img/debate.jpg",
-        "text": "A live debate on whether New Zealanders are better off investing through an adviser or doing it themselves. I handled the marketing and logistics: promotion, web page layout, ticket giveaway, venue and livestream.\n\nPart of the FMA's 2022 PRINZ Awards finalist entry.",
+        "text": "A live debate on whether New Zealanders are better off investing through an adviser or doing it themselves. I handled the marketing and logistics: promotion, graphic design for social media posts, web page layout, ticket giveaway, venue and livestream.",
         "results": [
           {
             "number": "100",
@@ -87,13 +87,15 @@
         "link": "https://www.youtube.com/watch?v=JYPubSkPk6A",
         "link_text": "Watch the debate",
         "background": "",
-        "image_wide": ""
+        "image_wide": "",
+        "link_2": "https://www.youtube.com/watch?v=fuY4PG8otdk",
+        "link_2_text": "See the highlights"
       },
       {
         "title": "World Investor Week 2021",
-        "role": "Ad targeting and design support",
+        "role": "Social media rollout and ad targeting",
         "image": "img/fiveds.jpg",
-        "text": "The FMA's Five D's of DIY Investing gave new investors five simple habits during a surge in DIY investing. I worked on ad targeting, along with some of the design.\n\nIn 2022, the FMA was named a finalist at the PRINZ Awards, run by the Public Relations Institute of New Zealand. The entry covered our wider work with online investors, including this campaign and The Great FMA Debate.",
+        "text": "The FMA's Five D's of DIY Investing gave new investors five simple habits during a surge in DIY investing. I worked on the social media rollout and ad targeting. A local agency handled the design.\n\nIn 2022, the FMA was named a finalist at the PRINZ Awards, run by the Public Relations Institute of New Zealand. The entry covered our wider work with online investors, including this campaign.",
         "results": [
           {
             "number": "Finalist",
@@ -113,10 +115,14 @@
       },
       {
         "title": "Her Money Matters 2023",
-        "role": "Events page, giveaway and ad targeting",
+        "role": "Events page, social posts and ad targeting",
         "image": "img/her-money.jpg",
-        "text": "A livestreamed International Women's Day event with women from across New Zealand's financial sector. I built the events page, ran the giveaway and targeted ads to bring people to the livestream. I also worked closely with the panelists, mostly influencers, on promotion.",
+        "text": "A livestreamed International Women's Day event with women from across New Zealand's financial sector. A local agency designed the events page, banners and hero post. I built the page and used the same colors, elements and themes to create in-house posts like these.\n\nOur core audience was women, so I set up ads to reach them. I also promoted the event with the panelists and worked with a local vendor to organize the livestream, which proved quite successful.",
         "results": [
+          {
+            "number": "1,400+",
+            "label": "livestream views"
+          },
           {
             "number": "200,000",
             "label": "approximate campaign reach"
@@ -126,10 +132,12 @@
             "label": "campaign engagement rate"
           }
         ],
-        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid0UTr7D7GoUqVwa3R9bqJdh4vt8AmcxPLj84JXJBgovkWdbZPkDyXu6pmb4tCmBquUl",
-        "link_text": "See the panelist post",
+        "link": "https://www.youtube.com/watch?v=NwcThxTjxbU",
+        "link_text": "Watch the livestream",
         "background": "",
-        "image_wide": "img/her-money-wide.jpg"
+        "image_wide": "img/her-money-wide.jpg",
+        "link_2": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid0UTr7D7GoUqVwa3R9bqJdh4vt8AmcxPLj84JXJBgovkWdbZPkDyXu6pmb4tCmBquUl",
+        "link_2_text": "See the panelist post"
       },
       {
         "title": "Talking money on social media",
@@ -146,7 +154,7 @@
         "title": "Misleading investment ads",
         "role": "Concept input, social rollout and ad targeting, 2021",
         "image": "img/ads.jpg",
-        "text": "A spoof company, Grabbit & Dash, showed people what a misleading investment ad looks like and how to report one. I joined the early concept discussions, then handled the social media rollout and ad targeting.",
+        "text": "A spoof company, Grabbit & Dash, showed people what a misleading investment ad looks like and how to report one. I joined the early concept discussions, then handled the social media rollout and ad targeting. A local agency handled the design.",
         "results": [],
         "link": "https://www.fma.govt.nz/consumer/investing/investing-basics/misleading-advertising-of-investment-products/",
         "link_text": "See the campaign page",
@@ -162,7 +170,7 @@
       {
         "title": "Creator partnerships",
         "image": "img/girls.jpg",
-        "text": "We worked with many influencers in the money space, including Simran Kaur of @friendsthatinvest (formerly Girls That Invest). She has over 870,000 followers on Instagram and 240,000 on TikTok, a bestselling book and a podcast that reached number one for business in the US. For this episode, our Chief Executive was the guest.",
+        "text": "We worked with many influencers in the money space, including Simran Kaur of @friendsthatinvest (formerly Girls That Invest). She has over 870,000 followers on Instagram and 240,000 on TikTok, a bestselling book and a podcast that reached number one for business in the US. For this episode, our Chief Executive was the guest. I created this post in-house using an audio snippet from the podcast, with motion graphics to animate the soundwaves.",
         "link": "https://www.instagram.com/p/CeUdimUuc-u/"
       },
       {
@@ -174,26 +182,26 @@
       {
         "title": "Money with Mary",
         "image": "img/mary.jpg",
-        "text": "A monthly series with Mary Holm, a Weekend Herald money columnist with two number one New Zealand bestsellers. She was made an Officer of the New Zealand Order of Merit for her work in financial education. I designed the graphics and edited some of the copy after checking with our legal team. About 5% average engagement.",
+        "text": "A monthly series with Mary Holm, a Weekend Herald money columnist with two number one New Zealand bestsellers. She was made an Officer of the New Zealand Order of Merit for her work in financial education. I designed the graphics and edited some of the copy following compliance checks. About 5% average engagement.",
         "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid02WTmPcc5Gg8JyikEGJBN2n9i78rbGZqonz1P7QxDoSQsvnuG4KXjxTczjBysWVxzBl"
       },
       {
-        "title": "Advisers vs finfluencers",
-        "image": "img/advisers.jpg",
-        "text": "Why a licensed adviser and an online personality aren't the same.",
-        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid02v6byeN83NmTrpsFj6bz1BkoWtmJdW2in7jbvktVoAsqThYP4JMh1dNxTQS6mBVetl"
+        "title": "Investor warnings",
+        "image": "img/warning.jpg",
+        "text": "A weekly warning we issued to help investors steer clear of new and emerging scams. They were popular with our audience and widely shared, averaging around 10% engagement with weekly ad spend. This post got over 370 likes and 30 shares.",
+        "link": "https://www.facebook.com/photo.php?fbid=672265244938803&set=pb.100064660003696.-2207520000&type=3"
       },
       {
         "title": "5 mins with the FMA",
         "image": "img/podcast.jpg",
-        "text": "The organization's first podcast, which I helped launch and recorded. Portrait by me.",
+        "text": "I helped launch the organization's first podcast and took care of production and distribution across podcast channels. Portrait by me.",
         "link": "https://www.fma.govt.nz/library/podcast/5-mins-with-the-fma-podcast-6-financial-advice-providers/"
       },
       {
-        "title": "Imposter websites",
-        "image": "img/imposter.jpg",
-        "text": "Showing how a fake site copies a real business.",
-        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid02u82sMPAnV1nvyVCFkg8VmLAqA2jt9UPWnwqc5Lk5jNNPNwJhPbw6zNhK5dYvJj3rl"
+        "title": "How to check an investment company",
+        "image": "img/reel-check.jpg",
+        "text": "A reel on avoiding imposter websites. I created the concept, workshopped the script, shot a prototype and briefed a local designer on the final product.",
+        "link": "https://www.instagram.com/reel/CwebxySLLgl/"
       }
     ]
   },
