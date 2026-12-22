@@ -349,14 +349,14 @@
               "by": "Where I'm from"
             },
             {
-              "name": "Anywhere in Thailand",
-              "by": "Favorite place in the world"
-            },
-            {
               "name": "Momo",
               "by": "Favorite food",
               "photo": "img/momo.webp",
               "nudge": "Click me"
+            },
+            {
+              "name": "Stoicism and journaling",
+              "by": "Last thing I got way too into"
             },
             {
               "name": "Run a full marathon",
