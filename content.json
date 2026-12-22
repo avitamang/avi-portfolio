@@ -323,7 +323,142 @@
       "Namaste",
       "Got a campaign in mind?",
       "Thanks for stopping by"
-    ]
+    ],
+    "off_the_clock": {
+      "title": "Off the clock",
+      "tab": "Off the clock",
+      "tab_back": "Back to work",
+      "intro": "Pick something off the shelf.",
+      "photo": "img/avi-thailand.jpg",
+      "shelf": [
+        {
+          "name": "Quick facts",
+          "icon": "places",
+          "items": [
+            {
+              "name": "Nepal",
+              "by": "Where I'm from"
+            },
+            {
+              "name": "Anywhere in Thailand",
+              "by": "Favorite place in the world"
+            },
+            {
+              "name": "Momo, a Nepalese and Tibetan dumpling",
+              "by": "Favorite food"
+            },
+            {
+              "name": "Run a full marathon",
+              "by": "Current goal"
+            }
+          ]
+        },
+        {
+          "name": "Books",
+          "icon": "books",
+          "items": [
+            {
+              "name": "Strange Pictures, Strange Houses, Strange Buildings",
+              "by": "Uketsu"
+            },
+            {
+              "name": "The Wind-Up Bird Chronicle, Kafka on the Shore, Norwegian Wood",
+              "by": "Haruki Murakami"
+            },
+            {
+              "name": "Neuromancer",
+              "by": "William Gibson"
+            },
+            {
+              "name": "There Is No Antimemetics Division",
+              "by": "qntm"
+            },
+            {
+              "name": "Do Androids Dream of Electric Sheep?, A Scanner Darkly",
+              "by": "Philip K. Dick"
+            }
+          ]
+        },
+        {
+          "name": "Films",
+          "icon": "films",
+          "items": [
+            {
+              "name": "Incendies, Sicario",
+              "by": "Denis Villeneuve, 2010 and 2015"
+            },
+            {
+              "name": "The Witch, Nosferatu",
+              "by": "Robert Eggers, 2015 and 2024"
+            },
+            {
+              "name": "Eternal Sunshine of the Spotless Mind",
+              "by": "Michel Gondry, 2004"
+            },
+            {
+              "name": "Apocalypse Now",
+              "by": "Francis Ford Coppola, 1979"
+            },
+            {
+              "name": "Memento",
+              "by": "Christopher Nolan, 2000"
+            },
+            {
+              "name": "Blade Runner",
+              "by": "Ridley Scott, 1982"
+            }
+          ]
+        },
+        {
+          "name": "Games",
+          "icon": "games",
+          "items": [
+            {
+              "name": "Elden Ring",
+              "by": ""
+            },
+            {
+              "name": "Sekiro",
+              "by": ""
+            },
+            {
+              "name": "Cyberpunk 2077",
+              "by": ""
+            },
+            {
+              "name": "Dark Souls 1 and 3",
+              "by": ""
+            },
+            {
+              "name": "Mass Effect Trilogy",
+              "by": ""
+            }
+          ]
+        },
+        {
+          "name": "Quotes",
+          "icon": "quotes",
+          "items": [
+            {
+              "name": "We suffer more often in imagination than in reality.",
+              "by": "Seneca"
+            },
+            {
+              "name": "What stands in the way becomes the way.",
+              "by": "Marcus Aurelius"
+            },
+            {
+              "name": "Treat others how you want to be treated.",
+              "by": "The golden rule"
+            },
+            {
+              "name": "I don't stop when I'm tired, I stop when I'm done.",
+              "by": "David Goggins"
+            }
+          ]
+        }
+      ]
+    }
   },
   "skills": {
     "title": "Skills",

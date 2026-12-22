@@ -282,8 +282,26 @@ figcaption b{display:block;color:var(--ink);font-weight:600}
 @keyframes bub{0%{transform:scale(0) rotate(-14deg)}7%{transform:scale(1.12) rotate(3deg)}12%{transform:scale(1)}93%{transform:scale(1);opacity:1}100%{transform:scale(.7);opacity:0}}@keyframes still{0%,99%{opacity:1}100%{opacity:0}}
 .shot.out img{transform:translate(-70vw,-34vh) rotate(-24deg) scale(1.18)}.shot.fly img{animation:land .95s cubic-bezier(.2,.75,.3,1) both}.shot.fly i{animation:thud .34s .56s ease-out}
 @keyframes land{0%{transform:translate(-70vw,-34vh) rotate(-24deg) scale(1.18)}58%{transform:translate(0,0) rotate(2.5deg) scale(1.03)}72%{transform:translate(-9px,11px) rotate(-.8deg) scale(1)}86%{transform:translate(3px,-4px) rotate(.4deg)}100%{transform:none}}@keyframes thud{40%{transform:translate(-5px,6px)}}
-.about:not(:has(img))>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:subgrid}.about #bio p:first-child{margin-top:0}
+.about:not(:has(img))>div:last-child{grid-column:1/-1}.about #bio p:first-child{margin-top:0}
 .about p{margin-top:20px;color:#c5c9cd;max-width:60ch}
+/* the personal side: the tab on the edge flips the photo and swaps the text for the shelf ("off_the_clock" in content.json) */
+.about{position:relative}.shot img{aspect-ratio:1;object-fit:cover;object-position:50% 45%}
+.sides{display:grid;align-items:center}.sides>div{grid-area:1/1;transition:opacity .35s,transform .45s cubic-bezier(.2,.75,.3,1),visibility .35s}
+.sides>[inert]{opacity:0;visibility:hidden;transform:translateX(50px)}#work[inert]{transform:translateX(-50px)}
+#flip{position:absolute;z-index:4;right:0;top:50%;translate:0 -50%;writing-mode:vertical-rl;rotate:180deg;border:3px solid #0b0c0d;border-left:0;background:var(--ac);color:#121315;font:700 17px/1 "Inter Tight",sans-serif;padding:24px 13px;cursor:pointer;box-shadow:5px -5px 0 #59626b;transition:padding .2s}
+#flip[hidden]{display:none}#flip:hover{padding-left:21px}#flip:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.about:has(#flip:not([hidden])){padding-right:calc(var(--g) + 48px)}
+#off h2{margin-bottom:0}#off>p{margin-top:12px}
+.shelf{display:flex;gap:clamp(6px,2vw,30px);margin-top:26px;border-bottom:7px solid #6d7f90;box-shadow:0 7px 0 #3a434c;max-width:680px}
+.shelf button{flex:1 1 0;border:0;background:none;padding:0 0 9px;color:var(--mu);font:500 16px/1.2 "Inter Tight",sans-serif;cursor:pointer;transition:translate .25s cubic-bezier(.2,.75,.3,1.4),color .2s}
+.shelf svg{display:block;width:100%;max-width:84px;height:auto;margin:0 auto 8px;overflow:visible;stroke:#0b0c0d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.shelf button:hover{translate:0 -6px;color:var(--ink)}.shelf [aria-selected=true]{translate:0 -10px;color:#fff;font-weight:700}.shelf button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.pans{display:grid;margin-top:30px;max-width:680px}.pans ul{grid-area:1/1;list-style:none;margin:0;padding:0}.pans ul:not(.on){visibility:hidden}
+.pans li{display:flex;justify-content:space-between;align-items:baseline;gap:4px 24px;padding:9px 0;border-bottom:1px solid var(--line);font-size:18px;line-height:1.35}.pans li:last-child{border:0}.pans span{color:var(--mu);font-size:15px;flex:none;text-align:right}
+@media(prefers-reduced-motion:no-preference){.pans .on li{animation:row .4s calc(var(--k)*55ms) both cubic-bezier(.2,.75,.3,1)}.about.off .shelf svg{animation:drop .55s calc(var(--k)*80ms + .15s) both cubic-bezier(.3,1.5,.5,1)}}
+@keyframes row{from{opacity:0;transform:translateX(26px)}}@keyframes drop{from{opacity:0;transform:translateY(-70px) rotate(-9deg)}}
+@media(max-width:760px){.about:has(#flip:not([hidden])){padding-right:var(--g)}#flip{top:calc(16vh + 110px);font-size:16px}.sides{align-items:start}.sides>[inert],#work[inert]{transform:translateY(24px)}.shelf{margin-top:20px}.shelf button{font-size:14px}.pans{margin-top:24px}.pans li{flex-direction:column;gap:1px;font-size:17px}.pans span{text-align:left}}
+@media(prefers-reduced-motion:reduce){.sides>div,.shelf button,#flip{transition:none}}
 footer{background:var(--ac);color:#121315;padding:12vh var(--g) 40px}
 footer h2{font-size:clamp(40px,7vw,100px)}
 footer p{font-size:20px;margin-top:26px}
@@ -371,7 +389,7 @@ footer small{display:block;margin-top:9vh;font-size:15px}
 <section class="intro" id="ai"><h2 data-t="videos.title"></h2><p data-t="videos.intro"></p></section>
 <div id="films"></div>
 
-<section class="about" id="about"><div class="shot"><i></i><button class="hi" data-say="about" aria-label="Say hi to Avi"><img data-src="about.photo" alt="Portrait of Avi Tamang"></button></div><div><h2 data-t="about.title"></h2><div id="bio"></div></div></section>
+<section class="about" id="about"><div class="shot"><i></i><button class="hi" data-say="about" aria-label="Say hi to Avi"><img data-src="about.photo" alt="Portrait of Avi Tamang"></button></div><button id="flip" aria-expanded="false" aria-controls="off" hidden></button><div class="sides"><div id="work"><h2 data-t="about.title"></h2><div id="bio"></div></div><div id="off" inert></div></div></section>
 
 <section class="skills" id="skills"><h2 data-t="skills.title"></h2><ul id="words"></ul></section>
 
@@ -426,6 +444,21 @@ $("#form").onsubmit=async e=>{e.preventDefault();const f=e.target,b=f.querySelec
   catch{said.textContent="That didn't go through. Your message is still here, so please try again, or reach me on LinkedIn."}
   b.disabled=false;b.textContent="Send message"};
 $("#bio").innerHTML=C.about.paragraphs.map(p=>`<p>${esc(p)}</p>`).join("");
+{const O=C.about.off_the_clock,A=$("#about"),F=$("#flip"),S=(O?.shelf||[]).filter(x=>x.name&&x.items?.length);
+if(S.length){const w="#ecedee",a="#9db2c6",d="#6d7f90",k="#2a2f35",art={
+ books:`<path fill="${d}" d="M12 78h76v20H12z"/><path fill="${w}" d="M20 58h64v20H20z"/><path fill="${a}" d="M10 38h70v20H10z"/><path d="M24 78v20M32 58v20M22 38v20M68 38v20"/><path fill="${w}" d="M30 36l44-15 6 15z"/>`,
+ films:`<path fill="${k}" d="M10 46h80v52H10z"/><path fill="${w}" d="M10 46h80v14H10z"/><path fill="${k}" d="M20 46h14l-8 14H12zM48 46h14l-8 14H40zM76 46h14v3l-7 11H68z"/><path fill="${a}" d="M9 40l76-22 4 13-76 22z"/><path fill="${k}" d="M24 36l14-4 0 13-14 4zM53 27l14-4 0 13-14 4z"/><path stroke="${a}" d="M20 73h40M20 85h26"/>`,
+ games:`<path fill="${a}" d="M28 48h44c14 0 20 14 22 32 1 12-3 18-9 18-8 0-11-14-19-14H34c-8 0-11 14-19 14-6 0-10-6-9-18 2-18 8-32 22-32z"/><path fill="none" d="M50 48c0-14 12-6 12-22"/><path fill="${k}" d="M27 57h7v6h6v7h-6v6h-7v-6h-6v-7h6z"/><circle cx="68" cy="60" r="4.5" fill="${w}"/><circle cx="77" cy="69" r="4.5" fill="${w}"/>`,
+ places:`<circle cx="74" cy="30" r="12" fill="${w}"/><path fill="${d}" d="M4 98l34-62 32 62z"/><path fill="${w}" d="M38 36l-15 27 9-4 6 8 7-8 8 4z"/><path fill="${a}" d="M46 98l24-38 26 38z"/>`,
+ quotes:`<path fill="${w}" d="M8 28h84v50H48L30 97V78H8z"/><path fill="${d}" d="M26 42h16v14L33 66h-7l5-10h-5zM54 42h16v14L61 66h-7l5-10h-5z"/>`};
+F.hidden=false;F.textContent=O.tab||"Off the clock";
+$("#off").innerHTML=`<h2>${esc(O.title||"Off the clock")}</h2>${O.intro?`<p>${esc(O.intro)}</p>`:""}<div class="shelf" role="tablist" aria-label="${esc(O.title||"Off the clock")}">${S.map((x,i)=>`<button role="tab" id="ob${i}" aria-controls="pn${i}" style="--k:${i}"><svg viewBox="0 14 100 86" aria-hidden="true">${art[x.icon]||art.quotes}</svg>${esc(x.name)}</button>`).join("")}</div><div class="pans">${S.map((x,i)=>`<ul role="tabpanel" id="pn${i}" aria-labelledby="ob${i}">${x.items.map((t,j)=>`<li style="--k:${j}">${esc(t.name)}${t.by?`<span>${esc(t.by)}</span>`:""}</li>`).join("")}</ul>`).join("")}</div>`;
+const B=[...$("#off").querySelectorAll("[role=tab]")],P=[...$("#off").querySelectorAll("[role=tabpanel]")],pick=i=>{B.forEach((b,j)=>{b.setAttribute("aria-selected",i===j);b.tabIndex=i===j?0:-1});P.forEach((p,j)=>p.classList.toggle("on",i===j))};
+B.forEach((b,i)=>{b.onclick=()=>pick(i);b.onkeydown=e=>{const n={ArrowRight:i+1,ArrowLeft:i-1}[e.key];if(n===undefined)return;const t=(n+B.length)%B.length;pick(t);B[t].focus()}});pick(0);
+const I=A.querySelector(".shot img"),H=A.querySelector(".hi");let run=0;if(O.photo)new Image().src=O.photo;
+F.onclick=async()=>{const off=A.classList.toggle("off"),n=++run;F.setAttribute("aria-expanded",off);F.textContent=off?O.tab_back||"Back to work":O.tab||"Off the clock";$("#work").inert=off;$("#off").inert=!off;
+ if(!I||!O.photo)return;const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,turn=(f,t,e)=>H.animate([{transform:`perspective(1100px) rotateY(${f}deg)`},{transform:`perspective(1100px) rotateY(${t}deg)`}],{duration:240,easing:e}).finished;
+ if(!calm)await turn(0,90,"ease-in").catch(()=>{});if(n!==run)return;I.src=off?O.photo:C.about.photo;if(!calm)turn(-90,0,"ease-out").catch(()=>{})}}}
 const cols=["#59626b","#454c54","#6d7f90","#3b4046","#9db2c6"];
 $("#cards").innerHTML=C.campaigns.cards.map((c,i)=>`<article class="card" style="--i:${i};--c:${cols[i%5]}">${c.image?`<figure class="fit${c.background?" own":""}" style="--im:url('${esc(encodeURI(c.image).replace(/'/g,"%27"))}')${/^#[0-9a-f]{3,6}$/i.test(c.background||"")?`;background:${c.background}`:""}"><picture>${c.image_wide?`<source media="(max-width:760px) and (max-height:700px)" srcset="${esc(c.image_wide)}">`:""}<img src="${esc(c.image)}" alt="${esc(c.title)} graphic"></picture></figure>`:`<figure class="big">${esc(c.title.replace(/ \d{4}$/,""))}</figure>`}<div><div><small>${esc(c.role)}</small><h3>${esc(c.title)}</h3>${c.text.split(/\n\s*\n/).map(t=>`<p>${esc(t)}</p>`).join("")}${url(c.link)||url(c.link_2)?`<p class="go">${[[c.link,c.link_text],[c.link_2,c.link_2_text]].filter(l=>url(l[0])).map(l=>`<a href="${url(l[0])}" target="_blank" rel="noopener">${esc(l[1]||"See more")}</a>`).join("")}</p>`:""}</div>${c.results?.length?`<dl>${c.results.map(n=>`<div><dt>${esc(n.label)}</dt><dd>${esc(n.number)}</dd></div>`).join("")}</dl>`:""}</div></article>`).join("");
 $("#films").innerHTML=C.videos.items.map((v,i)=>`<section class="film${v.vertical?" tall":""}"><div class="pin"><div class="top"><button class="screen" data-i="${i}" aria-label="Play ${esc(v.title)}">${v.stills.map((p,k)=>`<img src="${esc(p)}" alt=""${k?"":' class="on"'}>`).join("")}<i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i></button><div class="about-film"><h3>${esc(v.title)}</h3><p>${esc(v.text)}</p><small>${esc(v.length)}</small></div></div>

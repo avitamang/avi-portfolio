@@ -205,6 +205,47 @@ content:
             label: Greetings
             type: string
             list: true
+          - name: off_the_clock
+            label: Off the clock
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: tab
+                label: Tab
+                type: string
+              - name: tab_back
+                label: Tab back
+                type: string
+              - name: intro
+                label: Intro
+                type: text
+              - name: photo
+                label: Photo
+                type: image
+              - name: shelf
+                label: Shelf
+                type: object
+                list: true
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                  - name: icon
+                    label: Icon
+                    type: string
+                  - name: items
+                    label: Items
+                    type: object
+                    list: true
+                    fields:
+                      - name: name
+                        label: Name
+                        type: string
+                      - name: by
+                        label: By
+                        type: string
       - name: skills
         label: Skills
         type: object
