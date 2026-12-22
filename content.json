@@ -51,6 +51,7 @@
       }
     ],
     "music_button": "Play me",
+    "menu_music": "Music?",
     "music_note": "AI music, made by me",
     "music_cover": "img/quiet-escape.svg",
     "greetings": [

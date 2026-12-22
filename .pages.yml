@@ -49,6 +49,9 @@ content:
           - name: music_button
             label: Music button
             type: string
+          - name: menu_music
+            label: Menu music
+            type: string
           - name: music_note
             label: Music note
             type: string
