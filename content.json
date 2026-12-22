@@ -1,0 +1,749 @@
+{
+  "opening": {
+    "title": "Digital Communications Specialist",
+    "intro": "I'm Avi. I plan and create social content, targeted ads, video and design, with AI built into how I work. I spent six years in communications at New Zealand's financial regulator, making complex topics easy to understand.",
+    "portrait": "img/avi-bangkok.jpg",
+    "second_line": "I shoot, write, design and edit.",
+    "photo": "img/market.jpg",
+    "photo_credit": "Night market, Chiang Mai. Photo by me.",
+    "tracks": [
+      {
+        "title": "Quiet Escape",
+        "file": "img/quiet-escape.mp3",
+        "cover": "img/quiet-escape.svg",
+        "length": "3:25"
+      },
+      {
+        "title": "Paper Boat",
+        "file": "img/paper-boat.mp3",
+        "cover": "img/paper-boat.svg",
+        "length": "2:49"
+      },
+      {
+        "title": "Desk Lamp",
+        "file": "img/desk-lamp.mp3",
+        "cover": "img/desk-lamp.svg",
+        "length": "3:29"
+      },
+      {
+        "title": "Window Rain",
+        "file": "img/window-rain.mp3",
+        "cover": "img/window-rain.svg",
+        "length": "2:07"
+      },
+      {
+        "title": "Night Train",
+        "file": "img/night-train.mp3",
+        "cover": "img/night-train.svg",
+        "length": "3:26"
+      },
+      {
+        "title": "Morning Tea",
+        "file": "img/morning-tea.mp3",
+        "cover": "img/morning-tea.svg",
+        "length": "2:11"
+      },
+      {
+        "title": "Minimal Design",
+        "file": "img/minimal-design.mp3",
+        "cover": "img/minimal-design.svg",
+        "length": "2:16"
+      }
+    ],
+    "music_button": "Play me",
+    "music_note": "AI music, made by me",
+    "music_cover": "img/quiet-escape.svg",
+    "greetings": [
+      "Hi, I'm Avi",
+      "Welcome!",
+      "Namaste",
+      "Scroll down, there's more",
+      "Press play for some lofi"
+    ]
+  },
+  "campaigns": {
+    "title": "Campaigns for the Financial Markets Authority",
+    "intro": "Public campaigns that helped New Zealanders invest carefully, spot bad ads and question advice they see online.",
+    "cards": [
+      {
+        "title": "The Great FMA Debate 2021",
+        "role": "Marketing, social and event logistics",
+        "image": "img/debate.jpg",
+        "text": "A live debate on whether New Zealanders are better off investing through an adviser or doing it themselves. I handled the marketing and logistics: promotion, web page layout, ticket giveaway, venue and livestream.",
+        "results": [
+          {
+            "number": "100",
+            "label": "seats, sold out"
+          },
+          {
+            "number": "3,700+",
+            "label": "livestream views"
+          },
+          {
+            "number": "250+",
+            "label": "giveaway comments"
+          }
+        ],
+        "link": "https://www.youtube.com/watch?v=JYPubSkPk6A",
+        "link_text": "Watch the debate",
+        "background": "",
+        "image_wide": ""
+      },
+      {
+        "title": "World Investor Week 2021",
+        "role": "Ad targeting and design support",
+        "image": "img/fiveds.jpg",
+        "text": "The FMA's Five D's of DIY Investing gave new investors five simple habits during a surge in DIY investing. I worked mostly on ad targeting, along with some of the design.",
+        "results": [
+          {
+            "number": "Finalist",
+            "label": "PRINZ Awards, team campaign"
+          },
+          {
+            "number": "5.5%",
+            "label": "campaign engagement rate"
+          }
+        ],
+        "link": "https://www.linkedin.com/posts/avi-tamang_prinz-worldinvestorweek-fmadebate-activity-6926686029978513408-ZarA",
+        "link_text": "See the PRINZ finalist post",
+        "background": "",
+        "image_wide": ""
+      },
+      {
+        "title": "Her Money Matters 2023",
+        "role": "Events page, giveaway and ad targeting",
+        "image": "img/her-money.jpg",
+        "text": "A livestreamed International Women's Day event with women from across New Zealand's financial sector. I built the events page, ran the giveaway and targeted ads to bring people to the livestream. I also worked closely with the panelists, mostly influencers, on promotion.",
+        "results": [
+          {
+            "number": "200,000",
+            "label": "approximate campaign reach"
+          },
+          {
+            "number": "6%+",
+            "label": "campaign engagement rate"
+          }
+        ],
+        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid0UTr7D7GoUqVwa3R9bqJdh4vt8AmcxPLj84JXJBgovkWdbZPkDyXu6pmb4tCmBquUl",
+        "link_text": "See the panelist post",
+        "background": "",
+        "image_wide": "img/her-money-wide.jpg"
+      },
+      {
+        "title": "Talking money on social media",
+        "role": "Social content design and ad targeting, 2021",
+        "image": "img/guide.jpg",
+        "text": "The FMA's guide for people who talk about money online, one of the first of its kind. I designed the social media content and handled the ad targeting. Regulators in Australia and Canada approached the FMA about the guide.",
+        "results": [],
+        "link": "https://www.fma.govt.nz/library/articles/talking-about-money-online/",
+        "link_text": "See the current guide",
+        "background": "",
+        "image_wide": ""
+      },
+      {
+        "title": "Misleading investment ads",
+        "role": "Concept input, social rollout and ad targeting, 2021",
+        "image": "img/ads.jpg",
+        "text": "A spoof company, Grabbit & Dash, showed people what a misleading investment ad looks like and how to report one. I joined the early concept discussions, then handled the social media rollout and ad targeting.",
+        "results": [],
+        "link": "https://www.fma.govt.nz/consumer/investing/investing-basics/misleading-advertising-of-investment-products/",
+        "link_text": "See the campaign page",
+        "background": "",
+        "image_wide": ""
+      }
+    ]
+  },
+  "social": {
+    "title": "Social content",
+    "intro": "Posts, giveaways, a podcast and creator partnerships for the FMA. Select a post to open it.",
+    "posts": [
+      {
+        "title": "Creator partnerships",
+        "image": "img/girls.jpg",
+        "text": "We worked with many influencers in the money space, including Simran Kaur of @friendsthatinvest (formerly Girls That Invest). She has over 870,000 followers on Instagram and 240,000 on TikTok, a bestselling book and a podcast that reached number one for business in the US. For this episode, our Chief Executive was the guest.",
+        "link": "https://www.instagram.com/p/CeUdimUuc-u/"
+      },
+      {
+        "title": "Mental Health Awareness Week giveaway",
+        "image": "img/giveaway.jpg",
+        "text": "One of many giveaways we ran at the FMA. People tagged a friend to win goodie bags for mental and financial wellbeing. Over 400 likes and 1,300 entries. Product photo shot in-house.",
+        "link": "https://www.instagram.com/p/CxTqhABvqti/"
+      },
+      {
+        "title": "Money with Mary",
+        "image": "img/mary.jpg",
+        "text": "A monthly series with Mary Holm, a Weekend Herald money columnist with two number one New Zealand bestsellers. She was made an Officer of the New Zealand Order of Merit for her work in financial education. I designed the graphics and edited some of the copy after checking with our legal team. About 5% average engagement.",
+        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid02WTmPcc5Gg8JyikEGJBN2n9i78rbGZqonz1P7QxDoSQsvnuG4KXjxTczjBysWVxzBl"
+      },
+      {
+        "title": "Advisers vs finfluencers",
+        "image": "img/advisers.jpg",
+        "text": "Why a licensed adviser and an online personality aren't the same.",
+        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid02v6byeN83NmTrpsFj6bz1BkoWtmJdW2in7jbvktVoAsqThYP4JMh1dNxTQS6mBVetl"
+      },
+      {
+        "title": "5 mins with the FMA",
+        "image": "img/podcast.jpg",
+        "text": "The organization's first podcast, which I helped launch and recorded. Portrait by me.",
+        "link": "https://www.fma.govt.nz/library/podcast/5-mins-with-the-fma-podcast-6-financial-advice-providers/"
+      },
+      {
+        "title": "Imposter websites",
+        "image": "img/imposter.jpg",
+        "text": "Showing how a fake site copies a real business.",
+        "link": "https://www.facebook.com/FinancialMarketsAuthority/posts/pfbid02u82sMPAnV1nvyVCFkg8VmLAqA2jt9UPWnwqc5Lk5jNNPNwJhPbw6zNhK5dYvJj3rl"
+      }
+    ]
+  },
+  "videos": {
+    "title": "AI video",
+    "intro": "Three short films made with AI tools. Scroll to see how each one was put together, then press play.",
+    "items": [
+      {
+        "title": "ネパールへの旅 My Trip to Nepal",
+        "length": "1:56",
+        "text": "My first animated short, made for the Kling 4.5 Animation Challenge. Six-year-old Kentaro shows his class his drawings of Nepal, and they come to life in clay.",
+        "link": "https://youtu.be/NL_p30ncchQ",
+        "vertical": false,
+        "stills": [
+          "img/film-nepal-1.jpg",
+          "img/film-nepal-2.jpg",
+          "img/film-nepal-3.jpg",
+          "img/film-nepal-4.jpg",
+          "img/film-nepal-5.jpg",
+          "img/film-nepal-6.jpg"
+        ],
+        "steps": [
+          {
+            "step": "Concept",
+            "tools": "Claude, ChatGPT"
+          },
+          {
+            "step": "Video",
+            "tools": "Kling 4.5"
+          },
+          {
+            "step": "Voice",
+            "tools": "ElevenLabs"
+          },
+          {
+            "step": "Music",
+            "tools": "Google Flow Music"
+          },
+          {
+            "step": "Edit",
+            "tools": "DaVinci Resolve"
+          }
+        ]
+      },
+      {
+        "title": "Impersonation Scam",
+        "length": "0:30",
+        "text": "Your friend messages asking for money. Except it isn't your friend. I made this 30-second warning as a creative assessment for a cybersecurity awareness company in India, drawing on my work at New Zealand's Financial Markets Authority.",
+        "link": "https://youtube.com/shorts/Id-zghQ_AdU",
+        "vertical": true,
+        "stills": [
+          "img/film-scam-1.jpg",
+          "img/film-scam-2.jpg",
+          "img/film-scam-3.jpg",
+          "img/film-scam-4.jpg"
+        ],
+        "steps": [
+          {
+            "step": "Concept",
+            "tools": "Claude, ChatGPT"
+          },
+          {
+            "step": "Video",
+            "tools": "Google Flow"
+          },
+          {
+            "step": "Voice",
+            "tools": "ElevenLabs"
+          },
+          {
+            "step": "Edit",
+            "tools": "DaVinci Resolve"
+          }
+        ]
+      },
+      {
+        "title": "Mist and Copper",
+        "length": "0:21",
+        "text": "A concept ad for a tea brand that doesn't exist. I invented Mist and Copper to show what I can do as an AI filmmaker for ads: 21 seconds, from the misty Darjeeling hills to the finished tin.",
+        "link": "https://youtu.be/-72hJPpt2Ok",
+        "vertical": false,
+        "stills": [
+          "img/film-mist-1.jpg",
+          "img/film-mist-2.jpg",
+          "img/film-mist-3.jpg",
+          "img/film-mist-4.jpg",
+          "img/film-mist-5.jpg"
+        ],
+        "steps": [
+          {
+            "step": "Concept",
+            "tools": "Claude, ChatGPT"
+          },
+          {
+            "step": "Video",
+            "tools": "Google Flow"
+          },
+          {
+            "step": "Voice",
+            "tools": "ElevenLabs"
+          },
+          {
+            "step": "Music",
+            "tools": "Google Flow Music"
+          },
+          {
+            "step": "Edit",
+            "tools": "DaVinci Resolve"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "photo": "img/avi.jpg",
+    "paragraphs": [
+      "From 2019 to 2025 I worked in external communications at the Financial Markets Authority in Auckland. My work covered campaigns and events, paid ads on Meta, Google and LinkedIn, monthly reporting, video, design and the organization's first podcast.",
+      "In my last year there I also worked on secondment in regulatory services, handling public enquiries and tracking new online scams.",
+      "Before that I looked after social media for Tama Eatery & Bar and local youth clubs, including food photography and touring artists.",
+      "I'm currently based in Hyderabad, India, but often travel to Nepal and overseas. I speak English, Hindi and Nepalese."
+    ],
+    "greetings": [
+      "Hi",
+      "How can I help you?",
+      "How's your day going?",
+      "Namaste",
+      "Got a campaign in mind?",
+      "Thanks for stopping by"
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "list": [
+      {
+        "name": "Digital marketing",
+        "size": 6
+      },
+      {
+        "name": "AI content creation",
+        "size": 5
+      },
+      {
+        "name": "Social media strategy",
+        "size": 6
+      },
+      {
+        "name": "AI video",
+        "size": 4
+      },
+      {
+        "name": "Paid campaigns",
+        "size": 4
+      },
+      {
+        "name": "AEO",
+        "size": 4
+      },
+      {
+        "name": "SEO",
+        "size": 4
+      },
+      {
+        "name": "Web design",
+        "size": 4
+      },
+      {
+        "name": "Compliance",
+        "size": 3
+      },
+      {
+        "name": "Content calendars",
+        "size": 3
+      },
+      {
+        "name": "Copywriting",
+        "size": 3
+      },
+      {
+        "name": "Ad targeting",
+        "size": 3
+      },
+      {
+        "name": "Video editing",
+        "size": 3
+      },
+      {
+        "name": "Prompt engineering",
+        "size": 3
+      },
+      {
+        "name": "Graphic design",
+        "size": 3
+      },
+      {
+        "name": "Short-form video",
+        "size": 3
+      },
+      {
+        "name": "Social listening",
+        "size": 2
+      },
+      {
+        "name": "Performance reporting",
+        "size": 2
+      },
+      {
+        "name": "Influencer partnerships",
+        "size": 2
+      },
+      {
+        "name": "Community management",
+        "size": 2
+      },
+      {
+        "name": "Photography",
+        "size": 2
+      },
+      {
+        "name": "Podcast production",
+        "size": 2
+      },
+      {
+        "name": "Event logistics",
+        "size": 2
+      },
+      {
+        "name": "Email campaigns",
+        "size": 2
+      },
+      {
+        "name": "Landing pages",
+        "size": 2
+      },
+      {
+        "name": "Budget management",
+        "size": 2
+      },
+      {
+        "name": "Drone filming",
+        "size": 1
+      },
+      {
+        "name": "Color grading",
+        "size": 1
+      },
+      {
+        "name": "Logo design",
+        "size": 1
+      },
+      {
+        "name": "Vibe coding",
+        "size": 1
+      },
+      {
+        "name": "Brand guidelines",
+        "size": 1
+      },
+      {
+        "name": "Internal communications",
+        "size": 1
+      },
+      {
+        "name": "Regulatory communications",
+        "size": 1
+      },
+      {
+        "name": "Scam awareness",
+        "size": 1
+      },
+      {
+        "name": "Stakeholder engagement",
+        "size": 1
+      }
+    ]
+  },
+  "toolkit": {
+    "title": "Tools I know and use",
+    "intro": "What I've worked with, from first idea to final report.",
+    "groups": [
+      {
+        "name": "AI workflow",
+        "rows": [
+          {
+            "use": "Chat, strategy and copy",
+            "tools": "Claude, ChatGPT, Gemini Pro"
+          },
+          {
+            "use": "Image",
+            "tools": "Midjourney, ChatGPT, Google Gemini"
+          },
+          {
+            "use": "Video",
+            "tools": "Google Flow, Kling 4.5, Grok"
+          },
+          {
+            "use": "Voice",
+            "tools": "ElevenLabs"
+          },
+          {
+            "use": "Music",
+            "tools": "Suno, Google Flow Music"
+          },
+          {
+            "use": "Building and testing prompts",
+            "tools": "Google AI Studio"
+          }
+        ]
+      },
+      {
+        "name": "Marketing and content",
+        "rows": [
+          {
+            "use": "Design",
+            "tools": "Canva, Figma, Adobe Suite, ArtCraft Suite"
+          },
+          {
+            "use": "Video editing",
+            "tools": "Premiere Pro, DaVinci Resolve, Sony Vegas Pro, CapCut"
+          },
+          {
+            "use": "Paid ads",
+            "tools": "Meta, Google, LinkedIn"
+          },
+          {
+            "use": "Analytics and scheduling",
+            "tools": "Meta Business Suite, Google Analytics, LinkedIn Analytics"
+          },
+          {
+            "use": "Social listening",
+            "tools": "Brandwatch, Hootsuite"
+          },
+          {
+            "use": "CRM",
+            "tools": "Microsoft Dynamics 365"
+          },
+          {
+            "use": "Filming",
+            "tools": "DJI Action 5 Pro, DJI drone, DJI Mic 2"
+          }
+        ]
+      }
+    ]
+  },
+  "design": {
+    "title": "Design and logos",
+    "intro": "A Bangkok food map, two logo concepts and a hotel carousel.",
+    "main": {
+      "image": "img/places.jpg",
+      "title": "Places we ate"
+    },
+    "logos": [
+      {
+        "image": "img/momo.jpg",
+        "title": "Momo Near Me"
+      },
+      {
+        "image": "img/norling.jpg",
+        "title": "Norling Restaurant & Bar"
+      }
+    ],
+    "carousel": {
+      "title": "Sublime Comporta",
+      "label": "Self-directed design creative",
+      "text": "A carousel I designed on my own, not for a client. Short copy and photos work together to tell one slow-travel story about a hotel in Portugal.",
+      "slides": [
+        {
+          "image": "img/comporta-1.jpg",
+          "title": "Cover"
+        },
+        {
+          "image": "img/comporta-2.jpg",
+          "title": "Comporta style"
+        },
+        {
+          "image": "img/comporta-3.jpg",
+          "title": "Living water"
+        },
+        {
+          "image": "img/comporta-4.jpg",
+          "title": "Liquid sanctuaries"
+        },
+        {
+          "image": "img/comporta-5.jpg",
+          "title": "Food circle"
+        }
+      ]
+    }
+  },
+  "built": {
+    "title": "AI tools I've built",
+    "intro": "Working tools made through prompting and testing, without a traditional coding background.",
+    "items": [
+      {
+        "name": "Scam checker",
+        "text": "Checks suspicious links, scores the risk, points out warning signs and looks for matching alerts from regulators, including the FMA and the UK's FCA. Built in Google AI Studio.",
+        "demo": "scan"
+      },
+      {
+        "name": "Iron Mirror",
+        "text": "A mobile-first, Stoic-themed app for habits and streaks. It has a daily checklist, a focus timer that ticks off the task when you finish, a journal and a 35-day consistency map. All data stays in your browser.",
+        "demo": "mirror"
+      },
+      {
+        "name": "Compliance checker",
+        "text": "Reviews marketing material against regulatory standards.",
+        "demo": "check"
+      },
+      {
+        "name": "Content creation tool",
+        "text": "Writes copy tailored to different social channels. Built in Google AI Studio.",
+        "demo": "split"
+      },
+      {
+        "name": "Discord assistant",
+        "text": "Answers questions using market and regional data.",
+        "demo": "chat"
+      }
+    ],
+    "note": "Illustrations of what each tool does, not screenshots."
+  },
+  "vlog": {
+    "title": "Long-form video",
+    "intro": "Travel vlogs for my YouTube channel, Tamatia Explores.",
+    "name": "Hiking in Rimbick",
+    "text": "Two quiet days in the Darjeeling hills and an 18.8 km training hike, told mostly through the sounds of the trail.",
+    "link": "https://youtu.be/o7ze7EQZ8AY",
+    "length": "11:21",
+    "stills": [
+      {
+        "time": "0:08",
+        "image": "img/vlog-title.jpg"
+      },
+      {
+        "time": "0:42",
+        "image": "img/vlog-momo.jpg"
+      },
+      {
+        "time": "2:58",
+        "image": "img/vlog-drone.jpg"
+      },
+      {
+        "time": "5:14",
+        "image": "img/vlog-bridge.jpg"
+      },
+      {
+        "time": "6:56",
+        "image": "img/vlog-dog.jpg"
+      },
+      {
+        "time": "9:46",
+        "image": "img/vlog-river.jpg"
+      }
+    ],
+    "details": [
+      {
+        "label": "Filmed on",
+        "value": "DJI Action 5 Pro, DJI Mini 2 SE drone"
+      },
+      {
+        "label": "Sound",
+        "value": "DJI Mic Mini 2"
+      },
+      {
+        "label": "Edited in",
+        "value": "DaVinci Resolve"
+      },
+      {
+        "label": "Location",
+        "value": "Rimbick, Darjeeling district, West Bengal"
+      }
+    ]
+  },
+  "photography": {
+    "title": "Photography",
+    "intro": "Street, travel, portraits, live music and food. Select any photo to see it in full.",
+    "photos": [
+      {
+        "image": "img/market.jpg",
+        "description": "Night market, Chiang Mai, Thailand"
+      },
+      {
+        "image": "img/misty.jpg",
+        "description": "Rolling hills of New Zealand"
+      },
+      {
+        "image": "img/red.jpg",
+        "description": "Diwas Gurung x Albatross, Auckland"
+      },
+      {
+        "image": "img/whatipu.jpg",
+        "description": "Whatipu, New Zealand, 2017"
+      },
+      {
+        "image": "img/guitar.jpg",
+        "description": "Diwas Gurung x Albatross, Auckland"
+      },
+      {
+        "image": "img/stage.jpg",
+        "description": "Diwas Gurung x Albatross, Auckland"
+      },
+      {
+        "image": "img/valley.jpg",
+        "description": "Mountain valley in Nepal"
+      },
+      {
+        "image": "img/palms.jpg",
+        "description": "Coconut farm, Chiang Mai, Thailand"
+      },
+      {
+        "image": "img/muriwai.jpg",
+        "description": "Gannet colony, Muriwai, New Zealand, 2017"
+      },
+      {
+        "image": "img/portrait-1.jpg",
+        "description": "Portrait"
+      },
+      {
+        "image": "img/west-auckland.jpg",
+        "description": "West Auckland, New Zealand, 2016"
+      },
+      {
+        "image": "img/portrait-2.jpg",
+        "description": "Portrait"
+      },
+      {
+        "image": "img/tongariro.jpg",
+        "description": "Tongariro Crossing, New Zealand"
+      },
+      {
+        "image": "img/bao.jpg",
+        "description": "Bao bun"
+      },
+      {
+        "image": "img/gallery.jpg",
+        "description": "National Gallery of Art, Washington DC"
+      },
+      {
+        "image": "img/egg.jpg",
+        "description": "Noodles with a fried egg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's work together",
+    "intro": "Have a role or project in mind? Send me a message and I'll reply by email.",
+    "form_key": "03e9ff08-ff85-46e9-b67b-eed7cb2d28ec",
+    "sent": "Thanks, your message is on its way. I'll reply by email.",
+    "whatsapp": "",
+    "linkedin": "https://www.linkedin.com/in/avi-tamang/",
+    "linkedin_intro": "Prefer LinkedIn?",
+    "linkedin_text": "Connect with me there",
+    "footer": "Avimanyu Tamang"
+  }
+}

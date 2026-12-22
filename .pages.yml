@@ -1,0 +1,426 @@
+media:
+  input: img
+  output: img
+content:
+  - name: site
+    label: Portfolio
+    type: file
+    path: content.json
+    fields:
+      - name: opening
+        label: Opening
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: portrait
+            label: Portrait
+            type: image
+          - name: second_line
+            label: Second line
+            type: string
+          - name: photo
+            label: Photo
+            type: image
+          - name: photo_credit
+            label: Photo credit
+            type: string
+          - name: tracks
+            label: Tracks
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: file
+                label: File
+                type: file
+              - name: cover
+                label: Cover
+                type: image
+              - name: length
+                label: Length
+                type: string
+          - name: music_button
+            label: Music button
+            type: string
+          - name: music_note
+            label: Music note
+            type: string
+          - name: music_cover
+            label: Music cover
+            type: image
+          - name: greetings
+            label: Greetings
+            type: string
+            list: true
+      - name: campaigns
+        label: Campaigns
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: cards
+            label: Cards
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: role
+                label: Role
+                type: string
+              - name: image
+                label: Image
+                type: image
+              - name: text
+                label: Text
+                type: text
+              - name: results
+                label: Results
+                type: object
+                list: true
+                fields:
+                  - name: number
+                    label: Number
+                    type: string
+                  - name: label
+                    label: Label
+                    type: string
+              - name: link
+                label: Link
+                type: string
+              - name: link_text
+                label: Link text
+                type: string
+              - name: background
+                label: Background
+                type: string
+              - name: image_wide
+                label: Image wide
+                type: image
+      - name: social
+        label: Social
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: posts
+            label: Posts
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: image
+                label: Image
+                type: image
+              - name: text
+                label: Text
+                type: text
+              - name: link
+                label: Link
+                type: string
+      - name: videos
+        label: Videos
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: items
+            label: Items
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: length
+                label: Length
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: link
+                label: Link
+                type: string
+              - name: vertical
+                label: Vertical
+                type: boolean
+              - name: stills
+                label: Stills
+                type: image
+                list: true
+              - name: steps
+                label: Steps
+                type: object
+                list: true
+                fields:
+                  - name: step
+                    label: Step
+                    type: string
+                  - name: tools
+                    label: Tools
+                    type: string
+      - name: about
+        label: About
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: photo
+            label: Photo
+            type: image
+          - name: paragraphs
+            label: Paragraphs
+            type: text
+            list: true
+          - name: greetings
+            label: Greetings
+            type: string
+            list: true
+      - name: skills
+        label: Skills
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: list
+            label: List
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: size
+                label: Size
+                type: number
+      - name: toolkit
+        label: Toolkit
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: groups
+            label: Groups
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: rows
+                label: Rows
+                type: object
+                list: true
+                fields:
+                  - name: use
+                    label: Use
+                    type: string
+                  - name: tools
+                    label: Tools
+                    type: string
+      - name: design
+        label: Design
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: main
+            label: Main
+            type: object
+            fields:
+              - name: image
+                label: Image
+                type: image
+              - name: title
+                label: Title
+                type: string
+          - name: logos
+            label: Logos
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Image
+                type: image
+              - name: title
+                label: Title
+                type: string
+          - name: carousel
+            label: Carousel
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: label
+                label: Label
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: slides
+                label: Slides
+                type: object
+                list: true
+                fields:
+                  - name: image
+                    label: Image
+                    type: image
+                  - name: title
+                    label: Title
+                    type: string
+      - name: built
+        label: Built
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: items
+            label: Items
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: demo
+                label: Demo
+                type: string
+          - name: note
+            label: Note
+            type: text
+      - name: vlog
+        label: Vlog
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: name
+            label: Name
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: link
+            label: Link
+            type: string
+          - name: length
+            label: Length
+            type: string
+          - name: stills
+            label: Stills
+            type: object
+            list: true
+            fields:
+              - name: time
+                label: Time
+                type: string
+              - name: image
+                label: Image
+                type: image
+          - name: details
+            label: Details
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: Label
+                type: string
+              - name: value
+                label: Value
+                type: string
+      - name: photography
+        label: Photography
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: photos
+            label: Photos
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Image
+                type: image
+              - name: description
+                label: Description
+                type: string
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: form_key
+            label: Form key
+            type: string
+          - name: sent
+            label: Sent
+            type: string
+          - name: whatsapp
+            label: Whatsapp
+            type: string
+          - name: linkedin
+            label: Linkedin
+            type: string
+          - name: linkedin_intro
+            label: Linkedin intro
+            type: string
+          - name: linkedin_text
+            label: Linkedin text
+            type: string
+          - name: footer
+            label: Footer
+            type: string
