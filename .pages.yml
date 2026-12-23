@@ -62,6 +62,42 @@ content:
             label: Greetings
             type: string
             list: true
+          - name: scroll_cue
+            label: Scroll cue
+            type: object
+            fields:
+              - name: start
+                label: Start
+                type: string
+              - name: next
+                label: Next
+                type: string
+              - name: end
+                label: End
+                type: string
+              - name: dizzy
+                label: Dizzy
+                type: string
+              - name: drag
+                label: Drag
+                type: string
+                list: true
+              - name: fast
+                label: Fast
+                type: string
+              - name: ride
+                label: Ride
+                type: string
+              - name: throw
+                label: Throw
+                type: string
+              - name: spin
+                label: Spin
+                type: string
+              - name: whoa
+                label: Whoa
+                type: string
+                list: true
       - name: campaigns
         label: Campaigns
         type: object
@@ -255,6 +291,34 @@ content:
                       - name: nudge
                         label: Nudge
                         type: string
+                      - name: eat
+                        label: Eat
+                        type: object
+                        fields:
+                          - name: hint
+                            label: Hint
+                            type: string
+                          - name: left
+                            label: Left
+                            type: string
+                          - name: guest
+                            label: Guest
+                            type: string
+                          - name: again
+                            label: Again
+                            type: string
+                          - name: done
+                            label: Done
+                            type: string
+                          - name: lift
+                            label: Lift
+                            type: string
+                          - name: lift_hint
+                            label: Lift hint
+                            type: string
+                          - name: launch
+                            label: Launch
+                            type: string
       - name: skills
         label: Skills
         type: object

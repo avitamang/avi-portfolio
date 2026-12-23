@@ -60,7 +60,29 @@
       "Namaste",
       "Scroll down, there's more",
       "Press play for some lofi"
-    ]
+    ],
+    "scroll_cue": {
+      "start": "Scroll down",
+      "next": "Next up:",
+      "end": "You made it!",
+      "dizzy": "Whoa, slow down!",
+      "drag": [
+        "Where are you taking me?",
+        "Wow, I'm going on a trip!",
+        "Hey, this is fun!",
+        "Are we there yet?",
+        "Nice view from up here!",
+        "Please don't eat me!"
+      ],
+      "fast": "Wow, that was fast!",
+      "ride": "Oh, this is fun!",
+      "throw": "Wheee!",
+      "spin": "Mayday! Mayday!",
+      "whoa": [
+        "Wooahhh!",
+        "Slow down!"
+      ]
+    }
   },
   "campaigns": {
     "title": "Campaigns for the Financial Markets Authority",
@@ -351,8 +373,18 @@
             {
               "name": "Momo",
               "by": "Favorite food",
-              "photo": "img/momo.webp",
-              "nudge": "Click me"
+              "photo": "img/momo-basket.webp",
+              "nudge": "Click me",
+              "eat": {
+                "hint": "Go on, have one.",
+                "left": "left",
+                "guest": "How was it?",
+                "again": "Order more",
+                "done": "I'm done",
+                "lift": "Can I get a lift?",
+                "lift_hint": "Drag him into the basket.",
+                "launch": "Blast off!"
+              }
             },
             {
               "name": "Stoicism and journaling",
