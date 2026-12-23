@@ -596,6 +596,29 @@ const tow=(e,el,{from,put})=>{const calm=matchMedia("(prefers-reduced-motion:red
   put(px,py,vx,vy,ms);raf=requestAnimationFrame(step)};
  let raf=requestAnimationFrame(step);
  return{move(e){x=e.clientX;y=e.clientY},end(){cancelAnimationFrame(raf)}}};
+/* the rocket's way home from x,y to 0,0, inside the walls [left, right, top, bottom]. A random pick from the moves that suit where he is and that fit:
+   circles and figure eights need open space, by a wall he skims along it or swings away from it, and close to home he keeps it short */
+const flight=(x,y,[x0,x1,y0,y1],before)=>{const w=x1-x0,h=y1-y0,d=Math.max(1,Math.hypot(x,y)),ux=-x/d,uy=-y/d,big=Math.min(115,w*.24,h*.22),rnd=(a,b)=>a+Math.random()*(b-a),side=()=>Math.random()<.5?1:-1,T=2*Math.PI,
+ at=(m,o)=>[x+ux*m-uy*o,y+uy*m+ux*o],bez=(a,b)=>u=>{const v=1-u;return[v*v*v*x+3*v*v*u*a[0]+3*v*u*u*b[0],v*v*v*y+3*v*v*u*a[1]+3*v*u*u*b[1]]},
+ /* a straight line with full circles along it: [how far along, which side, radius] */
+ rings=list=>{const all=d+list.reduce((a,l)=>a+T*l[2],0);return u=>{let l=u*all,m=0;for(const[f,s,q]of list){if(l<f*d-m)return at(m+l,0);l-=f*d-m;m=f*d;if(l<T*q){const o=l/q;return at(m+Math.sin(o)*q,s*(1-Math.cos(o))*q)}l-=T*q}return at(m+l,0)}},
+ top=y0+rnd(24,.16*h),low=y1-rnd(40,.16*h),edge=Math.max(50,Math.min(110,w*.14)),nearX=x-x0<edge||x1-x<edge,nearTop=y-y0<edge,nearLow=y1-y<edge,near=nearX||nearTop||nearLow,corner=nearX&&(nearTop||nearLow),short=d<130,
+ moves={straight:[short?3:1,()=>u=>at(u*d,0)],
+  twirl:[short?4:1.5,()=>u=>at(u*d,0)],
+  hop:[short?3:0,()=>{const a=side()*rnd(24,46);return u=>at(u*d,Math.sin(u*Math.PI)*a)}],
+  wave:[short?0:near?1:2.5,()=>{const a=side()*Math.min(42,d*.11)*rnd(.6,1),c=d>500?rnd(2,3):rnd(1,2);return u=>at(u*d,Math.sin(u*T*c)*Math.sin(u*Math.PI)*a)}],
+  swing:[short?0:corner?4:nearX?3:1.5,()=>{const a=side()*d*rnd(.25,.55);return bez(at(d*.25,a),at(d*.8,a*.8))}],
+  loop:[short?0:corner?1.5:near?2:3,()=>rings([[rnd(.25,.75),side(),rnd(.55,1)*big]])],
+  eight:[d<260?0:near?.7:2,()=>{const s=side(),q=rnd(.45,.75)*big;return rings([[rnd(.25,.4),s,q],[rnd(.6,.75),-s,q]])}],
+  climb:[short?0:nearLow?4:nearTop?2:.8,()=>bez([x,top],[x*.25,top])],
+  dive:[short?0:nearTop?4:nearLow?2:.8,()=>bez([x,low],[x*.25,low])],
+  skim:[short?0:nearX?3:0,()=>bez([x,0],[x*.5,0])]},
+ fits=f=>{for(let i=0;i<=150;i++){const[a,b]=f(i/150);if(a<Math.min(x0+14,x)-1||a>Math.max(x1-14,x,0)+1||b<Math.min(y0+16,y)-1||b>Math.max(y1-26,y,0)+1)return false}return true};
+ let kind="straight",f=moves.straight[1]();const pool=Object.keys(moves).filter(k=>moves[k][0]&&k!==before);
+ while(pool.length){let n=Math.random()*pool.reduce((a,k)=>a+moves[k][0],0),i=0;while(i<pool.length-1&&(n-=moves[pool[i]][0])>0)i++;const k=pool.splice(i,1)[0];let g=null;for(let t=0;t<8&&!g;t++){g=moves[k][1]();if(!fits(g))g=null}if(g){kind=k;f=g;break}}
+ /* even speed along any shape */
+ const P=[],L=[0];for(let i=0;i<=160;i++){P.push(f(i/160));if(i)L.push(L[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]))}const len=L[160];
+ return{kind,spin:kind==="twirl"?side():0,ms:Math.max(short?800:1000,Math.min(2600,650+len*(kind==="straight"?.6:.85))),at:e=>{const l=Math.max(0,Math.min(1,e))*len;let i=1;while(i<160&&L[i]<l)i++;const k=(l-L[i-1])/(L[i]-L[i-1]||1);return[P[i-1][0]+(P[i][0]-P[i-1][0])*k,P[i-1][1]+(P[i][1]-P[i-1][1])*k]}}};
 /* tiny momo pieces, for the guide and the basket */
 const scatter=(x,y,home,n)=>{const mini='<svg viewBox="0 0 46 46"><path d="M23 6.5C25.5 3.5 29 5.5 27.5 9C36 12 43 20 43 29.5C43 38 34.5 41.5 23 41.5S3 38 3 29.5C3 20 10 12 18.5 9C17 5.5 20.5 3.5 23 6.5Z" fill="#f6efe2" stroke="#0b0c0d" stroke-width="4"/></svg>',bits=['<svg viewBox="0 0 10 8"><path d="M1 5L4 1L9 3L7 7Z" fill="#f6efe2"/></svg>','<svg viewBox="0 0 10 8"><path d="M1 2L8 1L9 6L3 7Z" fill="#e2d3b8"/></svg>','<svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="3.2" fill="none" stroke="#8fbf7f" stroke-width="2.4"/></svg>','<svg viewBox="0 0 10 8"><path d="M1 4L5 1L9 5L4 7Z" fill="#9db2c6"/></svg>'];
    for(let i=0;i<n;i++){const e=document.createElement("i"),whole=i%4===0,w=whole?8+Math.random()*4:3+Math.random()*4,a=Math.random()*Math.PI*2,v=26+Math.random()*78,dx=Math.cos(a)*v-14,up=Math.sin(a)*v-34,t=700+Math.random()*600,q=(Math.random()-.5)*900;e.className="bit";e.setAttribute("aria-hidden","true");e.style.width=w+"px";e.innerHTML=whole?mini:bits[Math.random()*bits.length|0];home.append(e);
@@ -662,20 +685,16 @@ const scatter=(x,y,home,n)=>{const mini='<svg viewBox="0 0 46 46"><path d="M23 6
  /* how fast he was moving when let go, in pixels per millisecond */
  const flung=()=>{const n=performance.now(),q=trail.filter(t=>n-t.n<100),a=q[0],b=q.at(-1);if(q.length<2||n-b.n>70)return[0,0];const t=Math.max(16,b.n-a.n),x=(b.x-a.x)/t,y=(b.y-a.y)/t,k=Math.min(1,3/(Math.hypot(x,y)||1));return[x*k,y*k]},
   home=()=>{cancelAnimationFrame(air);air=0;if(!sick)G.classList.remove("talk");G.classList.remove("held","air","flip","above");G.classList.add("back");G.style.translate="0px 0px";wait();homing=setTimeout(()=>{moved=false;G.classList.remove("back")},880)},
-  /* thrown: he bounces off the edges of the window. In the rocket he spins out, then flies himself back, with a full circle where there is room */
+  /* thrown: he bounces off the edges of the window. In the rocket he spins out, then flies himself back, a different way each time */
   toss=(vx,vy)=>{const J=G.querySelector(".jump"),t0=performance.now();let last=t0,hits=0,[px,py=0]=G.style.translate.split(" ").map(parseFloat),spin=0,loop=null;
    G.classList.remove("held");G.classList.add("air");chirp(ride.on?cue.spin:cue.throw);
    const wall=()=>{const b=G.getBoundingClientRect(),x0=4-b.left+px,x1=innerWidth-4-b.right+px,y0=8-b.top+py,y1=innerHeight-8-b.bottom+py;return[x0,x1,y0,y1]},
     bump=side=>{hits++;const b=G.getBoundingClientRect();J.animate([{scale:"1 1"},{scale:side?".68 1.24":"1.24 .68",offset:.3},{scale:"1 1"}],{duration:260,easing:"ease-out"});if(!ride.on&&hits<4)boom(b.left+b.width/2,b.top+b.height/2,"Boing!",document.body)},
-    /* pick the way home: the biggest circle that fits, on either side of the line and anywhere along it. Without room for one, he weaves, or rolls when he is nearly there */
-    route=n=>{const[x0,x1,y0,y1]=wall(),x=px,y=py,d=Math.max(1,Math.hypot(x,y)),ux=-x/d,uy=-y/d,up=ux<0?-1:1;
-     for(const q of[115,95,78,64])for(const f of[.5,.4,.6,.3,.7,.2])for(const s of[up,-up]){const at=d*f,nx=uy*s,ny=-ux*s,cx=x+ux*at+nx*q,cy=y+uy*at+ny*q,c=2*Math.PI*q;if(d<120||cx-q<x0+4||cx+q>x1-4||cy-q<y0+34||cy+q>y1-30)continue;
-      return{n,kind:"loop",ms:Math.max(1300,Math.min(2300,900+(d+c)*.8)),at:e=>{const l=e*(d+c),o=Math.max(0,Math.min(1,(l-at)/c))*2*Math.PI,m=l<at?l:l<at+c?at:l-c;return[x+ux*m+(ux*Math.sin(o)+nx*(1-Math.cos(o)))*q,y+uy*m+(uy*Math.sin(o)+ny*(1-Math.cos(o)))*q]}}}
-     const a=d<150?0:Math.min(46,d*.13);return{n,kind:a?"weave":"roll",ms:Math.max(1000,Math.min(1900,800+d)),at:e=>{const o=Math.sin(e*Math.PI*4)*a*Math.sin(e*Math.PI);return[x*(1-e)+uy*o,y*(1-e)-ux*o]}}},
+    route=n=>({n,...flight(px,py,wall(),G.dataset.way)}),
     fly=n=>{const dt=Math.min(32,Math.max(0,n-last)),t=n-t0;last=n;const[x0,x1,y0,y1]=wall();
      if(loop){const k=Math.min(1,(n-loop.n)/loop.ms),ease=k=>k<.5?2*k*k:1-(2-2*k)**2/2,e=ease(k);[px,py]=loop.at(e);px=Math.max(x0,Math.min(x1,px));py=Math.max(y0,Math.min(y1,py));
-      if(loop.kind==="roll"){aim+=dt*.36*Math.sin(k*Math.PI)*1.57}else{const[ax,ay]=loop.at(Math.max(0,e-.006)),[bx,by]=loop.at(Math.min(1,e+.006)),off=((Math.atan2(bx-ax,ay-by)*180/Math.PI-aim)%360+540)%360-180;aim+=off*(1-Math.exp(-dt/(k<.2?120:35)))}
-      R.style.transform=`rotate(${aim}deg)`;G.style.setProperty("--thrust",.7+Math.sin(k*Math.PI)*.7);if(k===1){home();settle();return}}
+      const[ax,ay]=loop.at(Math.max(0,e-.008)),[bx,by]=loop.at(Math.min(1,e+.008)),off=((Math.atan2(bx-ax,ay-by)*180/Math.PI-aim)%360+540)%360-180,q=Math.max(0,Math.min(1,(k-.2)/.55));aim+=off*(1-Math.exp(-dt/(k<.2?120:35)));
+      R.style.transform=`rotate(${aim+loop.spin*360*q*q*(3-2*q)}deg)`;G.style.setProperty("--thrust",.7+Math.sin(k*Math.PI)*.7);if(k===1){home();settle();return}}
      else{if(!ride.on)vy+=.0013*dt;const k=Math.exp(-dt/(ride.on?600:1500));vx*=k;vy*=k;px+=vx*dt;py+=vy*dt;
       if(px<x0||px>x1){px=px<x0?x0:x1;vx*=-.8;bump(true)}if(py<y0||py>y1){py=py<y0?y0:y1;if(Math.abs(vy)>.12)bump(false);vy*=-.72;vx*=.94}
       if(ride.on){aim+=dt*1.15*(vx<0?-1:1);R.style.transform=`rotate(${aim}deg)`;G.style.setProperty("--thrust",.9);if(t>950){loop=route(n);G.dataset.way=loop.kind}}
