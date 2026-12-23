@@ -11,43 +11,57 @@
         "title": "Quiet Escape",
         "file": "img/quiet-escape.mp3",
         "cover": "img/quiet-escape.svg",
-        "length": "3:25"
+        "length": "3:25",
+        "bpm": 80,
+        "first_beat": 0.7
       },
       {
         "title": "Paper Boat",
         "file": "img/paper-boat.mp3",
         "cover": "img/paper-boat.svg",
-        "length": "2:49"
+        "length": "2:49",
+        "bpm": 82,
+        "first_beat": 0.55
       },
       {
         "title": "Desk Lamp",
         "file": "img/desk-lamp.mp3",
         "cover": "img/desk-lamp.svg",
-        "length": "3:29"
+        "length": "3:29",
+        "bpm": 80,
+        "first_beat": 0.68
       },
       {
         "title": "Window Rain",
         "file": "img/window-rain.mp3",
         "cover": "img/window-rain.svg",
-        "length": "2:07"
+        "length": "2:07",
+        "bpm": 70,
+        "first_beat": 0.79
       },
       {
         "title": "Night Train",
         "file": "img/night-train.mp3",
         "cover": "img/night-train.svg",
-        "length": "3:26"
+        "length": "3:26",
+        "bpm": 84,
+        "first_beat": 0.31
       },
       {
         "title": "Morning Tea",
         "file": "img/morning-tea.mp3",
         "cover": "img/morning-tea.svg",
-        "length": "2:11"
+        "length": "2:11",
+        "bpm": 90,
+        "first_beat": 0.63
       },
       {
         "title": "Minimal Design",
         "file": "img/minimal-design.mp3",
         "cover": "img/minimal-design.svg",
-        "length": "2:16"
+        "length": "2:16",
+        "bpm": 86,
+        "first_beat": 0.67
       }
     ],
     "music_button": "Play me",

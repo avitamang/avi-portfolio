@@ -46,6 +46,12 @@ content:
               - name: length
                 label: Length
                 type: string
+              - name: bpm
+                label: Bpm
+                type: number
+              - name: first_beat
+                label: First beat
+                type: string
           - name: music_button
             label: Music button
             type: string
